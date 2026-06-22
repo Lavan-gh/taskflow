@@ -38,4 +38,15 @@ FlowForge AI is a next-generation productivity dashboard that combines smart tas
    ```
 
 5. **Configure Firebase**:
-   Update `src/firebase/config.ts` with your Firebase project settings.
+   Update `src/firebase/config.ts` with your Firebase project settings from the [Firebase Console](https://console.firebase.google.com/).
+
+## How to Push to GitHub
+
+If you are setting this up for the first time:
+
+1. Open your terminal in this folder.
+2. Initialize git: `git init`
+3. Add files: `git add .`
+4. Commit: `git commit -m "Initial commit"`
+5. Connect: `git remote add origin https://github.com/Lavan-gh/taskflow.git`
+6. Push: `git branch -M main` then `git push -u origin main`
