@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "user-avatar",
+      "description": "Professional user avatar",
+      "imageUrl": "https://picsum.photos/seed/user42/200/200",
+      "imageHint": "profile avatar"
+    },
+    {
+      "id": "productivity-bg",
+      "description": "Abstract productivity background",
+      "imageUrl": "https://picsum.photos/seed/flowforge/1200/800",
+      "imageHint": "abstract tech"
+    }
+  ]
+}
