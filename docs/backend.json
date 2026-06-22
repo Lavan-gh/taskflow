@@ -1,0 +1,48 @@
+
+{
+  "entities": {
+    "UserProfile": {
+      "title": "User Profile",
+      "description": "Store's user-specific settings and productivity statistics.",
+      "type": "object",
+      "properties": {
+        "displayName": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "totalTasks": { "type": "number" },
+        "completedTasks": { "type": "number" },
+        "productivityStreak": { "type": "number" },
+        "completionRate": { "type": "number" }
+      },
+      "required": ["displayName", "email"]
+    },
+    "Task": {
+      "title": "Task",
+      "description": "A productivity task within a user's workflow.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "status": { "type": "string", "enum": ["todo", "in-progress", "completed"] },
+        "priority": { "type": "string", "enum": ["low", "medium", "high"] },
+        "dueDate": { "type": "string", "format": "date" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "category": { "type": "string" },
+        "userId": { "type": "string" }
+      },
+      "required": ["title", "status", "priority", "userId"]
+    }
+  },
+  "auth": {
+    "providers": ["google.com", "password"]
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "The user's profile and stats."
+    },
+    "/users/{userId}/tasks/{taskId}": {
+      "schema": "Task",
+      "description": "The collection of tasks belonging to the user."
+    }
+  }
+}
